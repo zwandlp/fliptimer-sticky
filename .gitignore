@@ -1,0 +1,33 @@
+# ESP-IDF build outputs
+build/
+sdkconfig
+sdkconfig.old
+managed_components/
+dependencies.lock
+*.bin
+*.elf
+*.map
+
+# Local SenseCraft / CodeCraft staging & caches
+.sensecraft/
+
+# Duplicate / unrenamed local media drafts
+assets/*.png
+assets/微信图片_*
+
+# Secrets & local configs (NEVER commit keys!)
+.env
+.env.*
+*.key
+*.pem
+*secret*
+*credentials*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+*.log

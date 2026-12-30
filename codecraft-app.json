@@ -1,0 +1,164 @@
+{
+  "manifest_version": 1,
+  "identity": {
+    "app_id": "14549",
+    "remote_type": "Global",
+    "org_id": "60406598942912",
+    "account": "Zwandlp",
+    "created_at": "2026-12-29T09:37:34Z"
+  },
+  "info": {
+    "app_name": "FlipTimer · 翻转多面计时器",
+    "excerpt": "纯离线磁吸电子纸翻转计时器！利用 reTerminal Sticky 6 轴陀螺仪，待机翻转自动切换专注/休息/冲煮/拉伸/用餐/会议 6 大场景，计时中翻转仅旋转画面不清零。内置翻页/极简/衬线 3 套大数字皮肤、全局反显、一键静音、首次开机引导页与「?」帮助、网点进度条、完成次数打卡、温湿度与低电提示，全部配置断电记忆，零 API Key 刷入即用。",
+    "scene": "1",
+    "license": "MIT",
+    "author": "Zwandlp",
+    "allow_commerce": 0,
+    "allow_remix": 0,
+    "source_repo_url": null,
+    "activity_id": 2
+  },
+  "images": [
+    {
+      "path": "assets/cover.jpg",
+      "sha256": null,
+      "file_url": "https://sensecraft-statics.seeed.cc/refer/pic/1798549034519_U5bNTO_cover.png",
+      "role": "cover"
+    },
+    {
+      "path": "assets/4-sides.jpg",
+      "sha256": null,
+      "file_url": "https://sensecraft-statics.seeed.cc/refer/pic/1798549048383_DqbqTy_4-sides.png",
+      "role": "gallery"
+    }
+  ],
+  "deployment": {
+    "blocks": [
+      {
+        "id": "block_ft_intro_1",
+        "type": "paragraph",
+        "indent": 0,
+        "content": "FlipTimer 是一款专为 Seeed Studio reTerminal Sticky（3.97 英寸触控墨水屏）打造的纯离线磁吸翻转计时器。无需 Wi-Fi、无需账号、无需 API Key，刷入固件即可在书桌、机箱或冰箱上开箱即用。"
+      },
+      {
+        "id": "block_ft_intro_2",
+        "type": "bullet",
+        "indent": 0,
+        "content": "四面翻转与 6 大场景：默认绑定专注（25分）、休息（5分）、冲煮（3分）、拉伸（10分），内置用餐（20分）与会议（30分），可绑到任意朝向并自定义时长（1–180 分钟，NVS 断电记忆）。"
+      },
+      {
+        "id": "block_ft_intro_3",
+        "type": "bullet",
+        "indent": 0,
+        "content": "防误重置保护：待机/暂停/结束时翻转切换模式；计时进行中翻转仅旋转画面方向，绝不误清零进度。"
+      },
+      {
+        "id": "block_ft_intro_4",
+        "type": "bullet",
+        "indent": 0,
+        "content": "视觉与交互细节：翻页、极简（DIN）、衬线 3 套大数字皮肤随时切换；真·全局反显（「反」按钮）；一键静音（「音/静」）；首次开机引导页与顶部「?」帮助；1-bit 网点伪灰阶进度条与 25%/50%/75% 刻度线；最后 60 秒「收尾中」提示；累计完成次数打卡；SHT40 温湿度与 BQ27220 低电警示。"
+      },
+      {
+        "id": "block_ft_step_1",
+        "type": "step",
+        "indent": 0,
+        "title": "烧录 FlipTimer 固件",
+        "content": "烧录 FlipTimer 固件",
+        "expanded": true
+      },
+      {
+        "id": "block_ft_step_1_p1",
+        "type": "paragraph",
+        "indent": 0,
+        "content": "用支持数据传输的 USB-C 数据线将 reTerminal Sticky 连接到电脑，使用下方烧录工具刷入合并固件 FlipTimer-v1.0.0-contest.bin（偏移地址 0x0，全量擦除写入）。驱动自动识别 SSD1677 / SSD2677 两种电子纸控制器。"
+      },
+      {
+        "id": "block_ft_ff_1",
+        "type": "flash-firmware",
+        "indent": 0,
+        "config": {
+          "device_id": "100056818",
+          "device_type": "61",
+          "flash_mode": "bin",
+          "flash_address": "0x0",
+          "full_flash": true,
+          "muse_gadget": false
+        }
+      },
+      {
+        "id": "block_ft_step_2",
+        "type": "step",
+        "indent": 0,
+        "title": "首次开机与日常操作",
+        "content": "首次开机与日常操作",
+        "expanded": true
+      },
+      {
+        "id": "block_ft_step_2_p1",
+        "type": "paragraph",
+        "indent": 0,
+        "content": "烧录完成后设备自动重启，首次开机显示中文「FlipTimer 使用帮助」引导页：可点「进入计时器 (OK)」或「不再开机显示 (DOWN)」。之后随时可点顶部「?」重新打开帮助。"
+      },
+      {
+        "id": "block_ft_step_2_b1",
+        "type": "bullet",
+        "indent": 0,
+        "content": "轻触屏幕中央或短按 OK：开始 / 暂停 / 归零时停止响铃。"
+      },
+      {
+        "id": "block_ft_step_2_b2",
+        "type": "bullet",
+        "indent": 0,
+        "content": "点左上模式胶囊或长按 OK：循环切换当前朝向绑定的场景（专注/休息/冲煮/拉伸/用餐/会议）。"
+      },
+      {
+        "id": "block_ft_step_2_b3",
+        "type": "bullet",
+        "indent": 0,
+        "content": "UP / DOWN 键：短按 ±1 分钟、长按 ±5 分钟自定义时长（自动保存）。"
+      },
+      {
+        "id": "block_ft_step_2_b4",
+        "type": "bullet",
+        "indent": 0,
+        "content": "顶部「翻页/极简/衬线」切换皮肤，「音/静」一键静音，「反」切换全局反显深浅色模式；长按屏幕重置当前计时。"
+      },
+      {
+        "id": "block_ft_step_3",
+        "type": "step",
+        "indent": 0,
+        "title": "原创贡献与开源致谢",
+        "content": "原创贡献与开源致谢",
+        "expanded": true
+      },
+      {
+        "id": "block_ft_step_3_p1",
+        "type": "paragraph",
+        "indent": 0,
+        "content": "本项目在 AI 编程助手辅助下完成交互设计、旋转 UI、字库生成、NVS 记忆、真机调试与文档撰写，已在真实 reTerminal Sticky 上完成全功能验证。底层板级驱动参考并复用 Seeed Studio 官方开源仓库 Seeed-Projects/OSHW-reTerminal-Sticky。本应用采用 MIT 开源协议。"
+      }
+    ]
+  },
+  "bom": {
+    "materials": [
+      {
+        "id": "100056818",
+        "name": "reTerminal Sticky",
+        "quantity": "1",
+        "note": "主控设备（3.97 英寸触控墨水屏 / ESP32-S3，板载全部所需传感器与磁吸背壳）",
+        "buy_url": "https://www.seeedstudio.com/reTerminal-Sticky-p-6861.html?___store=retailer"
+      },
+      {
+        "name": "USB-C 数据线",
+        "quantity": "1",
+        "note": "需支持数据传输（用于烧录固件与充电）"
+      }
+    ]
+  },
+  "sync": {
+    "local_revision": 2,
+    "last_pushed_revision": 2,
+    "last_pushed_at": "2026-12-29T13:20:34Z",
+    "last_pushed_hash": null
+  }
+}

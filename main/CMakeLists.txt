@@ -1,0 +1,30 @@
+idf_component_register(
+    SRCS
+        "main.cpp"
+        "board/board.cpp"
+        "devices/sticky_display.cpp"
+        "devices/sticky_sht40.cpp"
+        "devices/sticky_battery.cpp"
+        "ui/canvas.cpp"
+        "ui/font.cpp"
+        "ft_events.cpp"
+        "ft_buzzer.cpp"
+        "ft_imu.cpp"
+        "ft_buttons.cpp"
+        "ft_touch.cpp"
+        "ft_storage.cpp"
+        "ft_ui.cpp"
+    INCLUDE_DIRS "." "board" "devices" "ui"
+    REQUIRES
+        esp_driver_gpio
+        esp_driver_i2c
+        esp_driver_ledc
+        esp_driver_spi
+        esp_hw_support
+        esp_timer
+        nvs_flash
+        bq27220
+        button
+        gt911
+        seeed_epaper
+)
